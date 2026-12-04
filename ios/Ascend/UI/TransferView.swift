@@ -42,7 +42,7 @@ struct TransferView: View {
                         step(1, "On the website, open Settings and export a backup.")
                         step(2, "Save the JSON file to Files on your iPhone.")
                         step(3, "Choose Import here, review the counts, then replace this workspace.")
-                        SafeLink(title: "Open your Ascend website", address: "https://ascend-college-planner.vercel.app/#settings")
+                        SafeLink(title: "Open your Ascend website", address: "https://ascend-college-planner.youssef-elboraei-2010.workers.dev/#settings")
                     }
                     Section("Move from iPhone to the website") { step(1, "Export a full backup here and save or share the JSON file."); step(2, "In the website’s Settings, import that backup."); Text("If you edit both copies, choose which one is the latest before transferring. A full backup import does not merge two workspaces.").font(.appCaption).foregroundStyle(colors.muted) }
                     Section("On this iPhone") {

@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ascend-college-planner",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-03",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "nodejs_compat_populate_process_env"
+  ],
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "ASCEND_ORIGIN": "https://ascend-college-planner.youssef-elboraei-2010.workers.dev",
+    "ASCEND_GITHUB_OWNER": "YoussefElb-Dev",
+    "ASCEND_GITHUB_OWNER_ID": "199689423",
+    "ASCEND_GITHUB_REPO": "ascend-private-sync"
+  }
+}

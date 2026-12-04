@@ -7,6 +7,8 @@ node_modules/
 qa-artifacts/
 *.log
 .vercel/
+.wrangler/
+.wrangler/
 .env
 .env.*
 !.env.example

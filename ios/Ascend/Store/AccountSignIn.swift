@@ -6,7 +6,7 @@ import UIKit
 @MainActor final class AccountSignIn: NSObject, ObservableObject, ASWebAuthenticationPresentationContextProviding {
     @Published private(set) var busy = false
     private var session: ASWebAuthenticationSession?
-    private let origin = "https://ascend-college-planner.vercel.app"
+    private let origin = "https://ascend-college-planner.youssef-elboraei-2010.workers.dev"
     func presentationAnchor(for session: ASWebAuthenticationSession) -> ASPresentationAnchor {
         UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.flatMap(\.windows).first { $0.isKeyWindow } ?? ASPresentationAnchor()
     }

@@ -41,7 +41,7 @@ struct DeviceSyncView: View {
                 SectionHeading(title: "Always your workspace")
                 Text("Edits sync after about 15 seconds, with checks roughly once a minute while the app is active. Offline changes stay saved here. Changes made independently on both devices pause for review.").font(.appCaption).foregroundStyle(colors.muted)
                 Text("Your complete workspace is encrypted before it reaches your private GitHub repository. Your connection is protected in iOS Keychain. iOS does not guarantee sync while the app is closed.").font(.appCaption).foregroundStyle(colors.muted)
-                SafeLink(title: "Open Ascend website", address: "https://ascend-college-planner.vercel.app")
+                SafeLink(title: "Open Ascend website", address: "https://ascend-college-planner.youssef-elboraei-2010.workers.dev")
             }
         }.navigationTitle("Device sync").navigationBarTitleDisplayMode(.inline)
             .fileExporter(isPresented: $exporting, document: document, contentType: .json, defaultFilename: filename) { result in if case .failure(let error) = result { store.error = error.localizedDescription } }
